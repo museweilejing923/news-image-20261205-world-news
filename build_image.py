@@ -249,7 +249,7 @@ def icon_vote(draw, b):
 
 
 PANELS = [
-    ("CONFLICT • PAKISTAN", "MINE HOSTAGES:\n5 DEAD", "Gunmen seized about 24–30 people at the Reko Diq copper-gold mine, including foreigners.",
+    ("CONFLICT • PAKISTAN", "MINE HOSTAGES:\n5 DEAD", "Gunmen seized about 24-30 people at the Reko Diq copper-gold mine, including foreigners.",
      (150, 60, 40), (250, 232, 222), icon_mine),
     ("DISASTER • CHINA", "TUNNEL FIRE\nKILLS 26", "A truck blaze in Fujian's Jikeng Tunnel: 22 died at the scene, 4 later in hospital.",
      (190, 90, 20), (252, 238, 220), icon_tunnel),
@@ -257,7 +257,7 @@ PANELS = [
      (70, 90, 140), (226, 234, 248), icon_city),
     ("CONFLICT • INDONESIA", "PAPUA TOLL\nREACHES 62", "69 injured in Jayapura unrest; police say more than 50 of the dead were civilians.",
      (60, 120, 80), (226, 242, 228), icon_island),
-    ("ECONOMY • USA", "US JOBS FALL\n6,000", "November payrolls missed a +90,000 forecast. S&P 500 −1.47%, Nasdaq −2.37% on AI worries.",
+    ("ECONOMY • USA", "US JOBS FALL\n6,000", "November payrolls missed a +90,000 forecast. S&P 500 down 1.47%, Nasdaq down 2.37% on AI worries.",
      (40, 90, 160), (222, 234, 250), icon_chart),
     ("TECH • CRYPTO", "BITCOIN BELOW\n$50,000", "It tumbled to about $42,000 as $400bn+ of crypto was wiped out in two days on encryption fears.",
      (180, 110, 20), (252, 240, 218), icon_coin),
